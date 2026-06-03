@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">DailyFuel Tracker</string>
+
+    <string-array name="goal_options">
+        <item>What is your goal?</item>
+        <item>Lose Weight</item>
+        <item>Maintain Weight</item>
+        <item>Gain Weight</item>
+    </string-array>
+</resources>
